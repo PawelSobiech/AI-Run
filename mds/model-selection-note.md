@@ -4,7 +4,7 @@
 **Author:** Paweł - Software Engineer
 **Project:** Meridian Retail Group Omnichannel Transition
 **Task:** Creating an UI5 application - initalizing the project
-**Committed location:** [Repo path or shared folder URL]
+**Committed location:** https://github.com/PawelSobiech/AI-Run
 
 ---
 
